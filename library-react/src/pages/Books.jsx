@@ -1,5 +1,6 @@
 import React from "react";
 import { books } from "../data";
+import Book from '../components/ui/Book';
 
 const Books = () => {
   return (
@@ -19,9 +20,7 @@ const Books = () => {
                   <option value="RATING">Rating</option>
                 </select>
               </div>
-              <div>
-
-              </div className="books">
+              <div className="books"></div>
               {books.map((book) => (
                 <Book book={book} key={book.id} />      
               ))}
